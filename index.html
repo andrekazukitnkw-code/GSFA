@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Animais e Espiritualidade — Livro Interativo</title>
+    <title>A Escolha — Livro Interativo</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Fontes Google: Crimson Pro para leitura literária e Cinzel para títulos clássicos -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -341,36 +341,82 @@
         const bookPages = [
             {
                 type: 'cover',
-                title: 'Grupo Socorrista Frncisco de Assis',
+                title: 'Grupo Socorrista Francisco de Assis : A Escolha',
                 subtitle: 'Animais e Espiritualidade',
-                author: 'Grupo de Jovens (Por Andre Kazuki)'
+                author: 'Grupo de Jovens'
             },
             {
                 type: 'page',
                 pageNum: 1,
-                chapter: 'Parte I',
-                hasDropCap: true,
+                chapter: 'Créditos',
+                hasDropCap: false,
                 paragraphs: [
-                    'Em um dia um homem pediu ajuda a Jesus, ele pediu para falar com Francisco de Assis porque seu cachorrinho estava muito doente.',
-                    'Então Francisco ouviu a sua prece e foi ver o que tinha acontecido, e o homem explicou a ele que seria uma situação muito grave e pediu a sua ajuda, mas Francisco infelizmente teve que dar uma das piores notícias de sua vida!',
-                    'Que para o animal não sofrer teria que sacrificá-lo. O homem ficou em choque com a notícia, mas como ele realmente ama seu pequeno companheiro, autorizou o sacrifício.'
+                    'Grupo Socorrista Francisco de Assis',
+                    '________________________________________________',
+                    'Projeto Desenvolvido por: Grupo de Jovens',
+                    'Professor Vinicius',
+                    'André Kazuki Tanikawa',
+                    'Fernanda Milanez',
+                    'João Lucas Costa Mendes',
+                    'Karen Yumi Tanikawa'
                 ]
             },
             {
                 type: 'page',
                 pageNum: 2,
+                chapter: 'Parte I',
+                hasDropCap: true,
+                paragraphs: [
+                    'Em um dia um homem pediu ajuda a Jesus, ele pediu para falar com Francisco de Assis porque seu cachorrinho estava muito doente.',
+                    'Então Francisco ouviu a sua prece e foi ver o que tinha acontecido, e o homem explicou a ele que seria uma situação muito grave e pediu a sua ajuda.',
+                    'Mas Francisco infelizmente teve que dar uma das piores notícias de suas vidas! Que para o animal não sofrer teria que sacrificá-lo.'
+                ]
+            },
+            {
+                type: 'page',
+                pageNum: 3,
                 chapter: 'Parte II',
                 hasDropCap: true,
                 paragraphs: [
-                    'O homem foi se despedir do cachorro, e falou baixinho em seu ouvido que era o melhor para ele e que ele ia ficar bem, para ir em paz. O homem deu o seu último beijinho na testa e um abraço bem forte, e deixou ele ir. Francisco virou para o homem e falou:',
-                    '"Ele ficará bem com os cuidados de Deus."',
-                    'E falou um ensinamento que o homem vai levar para a vida inteira: "Ninguém pode ver o reino de Deus, se não nascer de novo."',
-                    'Se precisar de ajuda com mais alguma coisa, é só dizer!'
+                    'O Homem ficou em choque com a notícia, mas como ele realmente amava seu pequeno companheiro, autorizou o sacrifício.',
+                    'O Homem foi se despedir do cachorro, e falou baixinho em seu ouvido que era o melhor para ele e que ele ia ficar bem, para ir em paz.',
+                    'O Homem deu o seu último beijinho na testa e um abraço bem forte, e deixou ele ir.'
+                ]
+            },
+            {
+                type: 'page',
+                pageNum: 4,
+                chapter: 'Parte III',
+                hasDropCap: true,
+                paragraphs: [
+                    'Francisco virou para o Homem e falou: "Ele ficará bem com os cuidados de Deus. O espírito do animal evolui através da reencarnação e desperta suas primeiras faculdades psíquicas antes de se tornar humano."',
+                    'E falou um ensinamento de Jesus que o Homem vai levar para a vida inteira: ',
+                    '“Ninguém pode ver o Reino de Deus se não nascer de novo”.'
+                ]
+            },
+            {
+                type: 'page',
+                pageNum: 5,
+                chapter: 'Bibliografia',
+                hasDropCap: false,
+                paragraphs: [
+                    'Grupo Socorrista Francisco de Assis',
+                    '________________________________________________',
+                    'André Kazuki Tanikawa',
+                    'Fernanda Milanez',
+                    'João Lucas Costa Mendes',
+                    'Karen Yumi Tanikawa',
+                    '________________________________________________',
+                    'Fontes:',
+                    'O Problema do Ser, do Destino e da Dor de Léon Denis.',
+                    'Todos os Animais Merecem o Céu de Marcel Benedetti.',
+
+                    
                 ]
             },
             {
                 type: 'back-cover',
-                synopsis: 'Um trabalho em equipe do grupo de jovens, espero que goste! Ou que tenha gostado!',
+                synopsis: ['Um trabalho em equipe do grupo de jovens, espero que goste! Ou que tenha gostado! \n__________________________________________________________ Website desenvolvido por Andre Kazuki Tanikawa'],
                 edition: 'GSFA • 2026'
             }
         ];
@@ -543,7 +589,7 @@
 
                             <!-- Rodapé com Número da Página -->
                             <footer class="pt-3 mt-2 border-t border-stone-300/50 flex justify-between items-center text-xs text-stone-500 font-serif">
-                                <span class="italic text-[11px] text-stone-400">Grupo Socorrista Frncisco de Assis</span>
+                                <span class="italic text-[11px] text-stone-400">Grupo Socorrista Francisco de Assis</span>
                                 <span class="font-semibold text-stone-700 bg-stone-200/60 px-2.5 py-0.5 rounded-full">${item.pageNum}</span>
                             </footer>
 
